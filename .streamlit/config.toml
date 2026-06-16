@@ -1,0 +1,6 @@
+[server]
+# Force Streamlit to automatically reload changes on save
+runOnSave = true
+
+# Change the file watcher to poll instead of watchdog if it skips subfolders
+fileWatcherType = "poll"

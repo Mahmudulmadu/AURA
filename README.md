@@ -1,1 +1,1 @@
-# AURA
+# AURA (AI Unified Recognition Attendance)
