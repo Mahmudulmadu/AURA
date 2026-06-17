@@ -1,18 +1,24 @@
 import streamlit as st
 
 def style_background_home():
-    st.markdown(
-        """
-        <style>
-        .stApp {
-            background-color: #9736e1bf !important ;
-            
-        }
-        </style>
-        """,
-        unsafe_allow_html=True
-    )
+    st.markdown("""
+    <style>
+    .stApp {
+        background-color: #9736e1bf !important;
+    }
 
+    div[data-testid="stColumn"] {
+        background-color: #4fb505bf !important;
+        padding: 2rem;
+        border-radius: 30px;
+        text-align: center;
+    }
+
+    div[data-testid="stHorizontalBlock"] {
+        align-items: center;
+    }
+    </style>
+    """, unsafe_allow_html=True)
 
 def style_background_dashboard():
     st.markdown(
@@ -33,9 +39,9 @@ def style_base_layout():
         """
         <style>
 
-        @import url('https://fonts.googleapis.com/css2?family=Climate+Crisis:YEAR@1979&display=swap');
+        /* @import url('https://fonts.googleapis.com/css2?family=Climate+Crisis:YEAR@1979&display=swap');
         @import url('https://fonts.googleapis.com/css2?family=Climate+Crisis:YEAR@1979&family=Outfit:wght@100..900&display=swap');
-        
+        */
                 .stApp {
         /* Hide top tool bar of streamlit */
 
