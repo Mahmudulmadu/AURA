@@ -4,6 +4,8 @@ AURA Class is a smart attendance system that lets teachers mark a whole class pr
 
 Built with **Streamlit**, **dlib** (face embeddings), **Resemblyzer** (voice embeddings), and **Supabase** (Postgres) as the backend.
 
+> 🎬 **[Watch the demo video](https://drive.google.com/file/d/1jNbDTwWHfuIJBeNshnFGAEx8qiqLIxWn/view?usp=sharing)** to see AURA Class in action.
+
 ---
 
 ## ✨ Features
