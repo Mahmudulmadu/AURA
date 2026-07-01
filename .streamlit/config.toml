@@ -4,3 +4,11 @@ runOnSave = true
 
 # Change the file watcher to poll instead of watchdog if it skips subfolders
 fileWatcherType = "poll"
+
+[theme]
+base = "dark"
+primaryColor = "#5865F2"
+backgroundColor = "#0E1020"
+secondaryBackgroundColor = "#1B1F3B"
+textColor = "#E5E7EB"
+font = "sans serif"
